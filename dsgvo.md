@@ -21,7 +21,3 @@ SingleTool ist ein allgemeinen Datenverarbeitungstool ähnlich eines Texteditors
 SingleTool enthält keinerlei Telemetrie oder sonstige Methoden (wie Cookies oder Werbung), die von sich aus personenbezogene Daten in die Cloud schicken, außer man konfiguriert SingleTool entsprechend.  In diesem Fall wird SingleTool bei der Einrichtung der jeweiligen Funktion darüber entsprechend informieren.  Auch für die dadurch evtl. entstehende Verbreitung der Daten durch SingleTool ist man dann entsprechend vollumfänglich selbst verantwortlich.
 
 **Die grundlegende Telemetrie vom Google-Playstore oder Google-Cloud-Messaging und Dritt- und Viertlibraries kann ich nicht abstellen.**  Google gibt also evtl. personenbezogene Daten an Dritte (z. B. mich) weiter, ohne dass dafür ein diesbezüglicher Vertrag zur Auftragsverarbeitung mir mir existiert.  Die mit einem solchen Vertrag verbundenen Pflichten können privat unentgeltlich veröffentlichende Softwareautoren, wie ich, üblicherweise nicht erbringen, weder finanziell, noch zeitlich noch arbeitstechnisch.  Da ich nicht Google bin, ist mir außerdem unbekannt, welche Daten mir von Google zugänglich gemacht werden, folglich kann ich das weder erklären noch Auskunft darüber erteilen.  Ich weiß auch nicht mehr darüber als das, was Google dazu öffentlich preisgibt.
-
-Hinweis:
-
-Alle Namensnennungen geschehen ohne Wissen der Eigentümer, stellen keine Werbung dar und stammen aus der wahrheitsgemäßen Darstellung meiner persönlichen Meinung.
