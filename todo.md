@@ -1,0 +1,1 @@
+[ [Homepage](https://www.singletool.de/) | [Wiki](.) | [FAQ](faq) | [TODO](todo) | [Datenschutz](dsgvo) ]
