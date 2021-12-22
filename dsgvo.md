@@ -13,6 +13,7 @@ Alle speziellen Dinge stehen hier.
 > - https://www.singletool.de/
 > - https://valentin.hilbig.de/
 > - https://github.com/hilbix/
+> - https://github.com/singletool/
 >
 > Im Zweifel bitte vorher nachfragen.  Kontaktmöglichkeiten siehe https://valentin.hilbig.de/
 
